@@ -2,3 +2,4 @@
 
 - 2023-09-30: add .env.example
 - 2023-09-30: update contract compiler
+- 2023-10-04: add tests for the allowlist
