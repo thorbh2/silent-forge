@@ -4,3 +4,4 @@
 - 2023-09-30: update contract compiler
 - 2023-10-04: add tests for the allowlist
 - 2023-10-04: add events for tracking
+- 2023-10-08: fix mint logic edge case
