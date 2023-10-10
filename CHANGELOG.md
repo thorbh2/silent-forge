@@ -6,3 +6,4 @@
 - 2023-10-04: add events for tracking
 - 2023-10-08: fix mint logic edge case
 - 2023-10-10: add frontend skeleton
+- 2023-10-10: add tests for the allowlist
