@@ -10,3 +10,4 @@
 - 2023-10-11: add collection config
 - 2023-10-12: update README with setup instructions
 - 2023-10-13: wire up wallet connect
+- 2023-10-13: fix nonce handling in mint
