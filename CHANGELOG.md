@@ -9,3 +9,4 @@
 - 2023-10-10: add tests for the allowlist
 - 2023-10-11: add collection config
 - 2023-10-12: update README with setup instructions
+- 2023-10-13: wire up wallet connect
